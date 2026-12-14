@@ -20,3 +20,9 @@ add up to that month's Online shop and Subscription rows in sales-monthly.csv.
 - `first_order`: yes for a customer's first one-off order
 - `discount_code`: WELCOME10 (10% off a first order), HOLIDAY15 (15% off in December), SUB10, or empty
 - `unit_price_usd` is the list price; `total_usd` is what the customer paid (bags x price, less any discount)
+
+## faq.md and price-sheet.md
+The customer FAQ (shipping, subscriptions, the coffees, refunds, the cafés, gift cards, classes) and the price sheet
+(shop prices, gift subscriptions, and the wholesale tiers and terms), as of December 2026. The owner-job cases
+(customer-inbox, wholesale-quote, memo-to-posts, front-desk) give them to the model; their answer keys are judged
+against them.

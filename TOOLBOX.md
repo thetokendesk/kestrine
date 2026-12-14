@@ -21,6 +21,9 @@ pptxgenjs (PowerPoint), exceljs (Excel), docx (Word), chart.js (to use it in a p
   a spreadsheet each sheet as printed after recalculating every formula, a video a frame every 2 seconds, a web page
   full-page screenshots at desktop and phone width. The PNGs go to `<file>-preview/`; their paths are printed.
   Look at them before you finish.
+- `playtest <page.html> [--keys "<steps>"] [--eval "<js>"]`: plays a browser game in Chromium on this Mac's GPU,
+  pressing the keys you give it, and prints page errors, console errors, failed requests, the frame rate and the
+  screenshots taken along the way. `playtest --help` lists the steps.
 
 ## Fonts
 
